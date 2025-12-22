@@ -30,7 +30,7 @@ export default function CreateEventPage() {
         setLoading(true);
 
         try {
-            const API_BASE_URL = process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000";
+            const API_BASE_URL = process.env.NEXT_PUBLIC_API_URL ;
             await axios.post(`${API_BASE_URL}/api/events`, {
                 title: formData.title,
                 description: formData.description,

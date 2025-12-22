@@ -1,19 +1,29 @@
+"use client";
+
 import Link from "next/link";
 import EventCard from "./components/EventCard";
-import axios from "axios";
+import { useState, useEffect } from "react";
+import axiosInstance from "../utils/axiosInstance";
 
-export default async function Home() {
-  let events = [];
-  try {
-    const API_BASE_URL = process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000";
-    const response = await axios.get(`http://localhost:5000/api/events`);
-    // Show only approved events on home page, limit to 6
-    console.log("data from events"+ response);
-    // events = response.data.filter(e => e.status === "approved").slice(0, 6);
-    events = response.data;
-  } catch (error) {
-    console.error("Failed to fetch events:", error);
-  }
+export default function Home() {
+  const [events, setEvents] = useState([]);
+  const [loading, setLoading] = useState(true);
+
+  useEffect(() => {
+    const fetchEvents = async () => {
+      try {
+        const response = await axiosInstance.get("/api/events");
+        // Show only approved events on home page, limit to 6
+        setEvents(response.data);
+      } catch (error) {
+        console.error("Failed to fetch events:", error);
+      } finally {
+        setLoading(false);
+      }
+    };
+
+    fetchEvents();
+  }, []);
 
   return (
     <main className="min-h-screen bg-gradient-to-br from-slate-950 via-slate-900 to-slate-950">
@@ -53,7 +63,12 @@ export default async function Home() {
           </Link>
         </div>
 
-        {events.length > 0 ? (
+        {loading ? (
+          <div className="text-center py-16">
+            <div className="inline-block animate-spin rounded-full h-12 w-12 border-b-2 border-blue-500"></div>
+            <p className="text-slate-400 text-lg mt-4">Loading events...</p>
+          </div>
+        ) : events.length > 0 ? (
           <div className="grid gap-6 grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
             {events.map((event) => (
               <EventCard key={event._id} event={event} />

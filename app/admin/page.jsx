@@ -34,7 +34,7 @@ export default function AdminPage() {
         setLoading(true);
         setError("");
         try {
-            const API_BASE_URL = process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000";
+            const API_BASE_URL = process.env.NEXT_PUBLIC_API_URL ;
             if (activeTab === "events") {
                 const response = await axios.get(`${API_BASE_URL}/api/admin/events`, {
                     headers: { Authorization: `Bearer ${token}` },
@@ -61,7 +61,7 @@ export default function AdminPage() {
     const handleEventStatusUpdate = async (eventId, status) => {
         setActionLoading(eventId);
         try {
-            const API_BASE_URL = process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000";
+            const API_BASE_URL = process.env.NEXT_PUBLIC_API_URL;
             await axios.put(`${API_BASE_URL}/api/admin/events/${eventId}`, 
                 { status },
                 { headers: { Authorization: `Bearer ${token}` } }
@@ -81,7 +81,7 @@ export default function AdminPage() {
     if (authLoading || loading && (events.length === 0 && bookings.length === 0 && users.length === 0)) {
         return <Loading fullScreen />;
     }
-
+        
     return (
         <main className="min-h-screen bg-gradient-to-br from-slate-950 via-slate-900 to-slate-950 py-12">
             <div className="container mx-auto px-6">

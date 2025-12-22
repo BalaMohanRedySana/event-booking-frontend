@@ -6,7 +6,8 @@ export default async function EventsPage() {
     let error = null;
 
     try {
-        const API_BASE_URL = process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000";
+        // Use API_URL for server-side calls (Docker network), NEXT_PUBLIC_API_URL for client-side
+        const API_BASE_URL = process.env.API_URL || process.env.NEXT_PUBLIC_API_URL ;
         const response = await axios.get(`${API_BASE_URL}/api/events`);
         // Show only approved events to public
         console.log(response.data);

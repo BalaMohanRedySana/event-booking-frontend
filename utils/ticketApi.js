@@ -1,7 +1,7 @@
 // utils/ticketApi.js
 import axios from 'axios';
 
-const API_URL = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000/api';
+const API_URL = process.env.NEXT_PUBLIC_API_URL ;
 
 // Get auth token from localStorage
 const getAuthHeader = () => {
@@ -11,7 +11,7 @@ const getAuthHeader = () => {
 
 // Get all tickets for logged-in user
 export const getMyTickets = async () => {
-  const response = await axios.get(`${API_URL}/tickets/my-tickets`, {
+  const response = await axios.get(`${API_URL}/api/tickets/my-tickets`, {
     headers: getAuthHeader(),
   });
   return response.data;
@@ -19,7 +19,7 @@ export const getMyTickets = async () => {
 
 // Get specific ticket by ID
 export const getTicketById = async (ticketId) => {
-  const response = await axios.get(`${API_URL}/tickets/${ticketId}`, {
+  const response = await axios.get(`${API_URL}/api/tickets/${ticketId}`, {
     headers: getAuthHeader(),
   });
   return response.data;
@@ -28,7 +28,7 @@ export const getTicketById = async (ticketId) => {
 // Cancel a ticket
 export const cancelTicket = async (ticketId) => {
   const response = await axios.put(
-    `${API_URL}/tickets/${ticketId}/cancel`,
+    `${API_URL}/api/tickets/${ticketId}/cancel`,
     {},
     {
       headers: getAuthHeader(),
@@ -39,7 +39,7 @@ export const cancelTicket = async (ticketId) => {
 
 // Get organizer bookings
 export const getOrganizerBookings = async () => {
-  const response = await axios.get(`${API_URL}/tickets/organizer/bookings`, {
+  const response = await axios.get(`${API_URL}/api/tickets/organizer/bookings`, {
     headers: getAuthHeader(),
   });
   return response.data;

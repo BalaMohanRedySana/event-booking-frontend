@@ -20,7 +20,7 @@ export default function EventDetailPage() {
     useEffect(() => {
         const fetchEvent = async () => {
             try {
-                const API_BASE_URL = process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000";
+                const API_BASE_URL = process.env.NEXT_PUBLIC_API_URL ;
                 const response = await axios.get(`${API_BASE_URL}/api/events/${params.id}`);
                 console.log(response);
                 setEvent(response.data);
@@ -45,7 +45,7 @@ export default function EventDetailPage() {
         setSuccess("");
 
         try {
-            const API_BASE_URL = process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000";
+            const API_BASE_URL = process.env.NEXT_PUBLIC_API_URL;
             await axios.post(`${API_BASE_URL}/api/bookings/${params.id}`, {}, {
                 headers: {
                     Authorization: `Bearer ${token}`,

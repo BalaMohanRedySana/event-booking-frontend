@@ -23,7 +23,7 @@ export default function RegisterPage() {
         setLoading(true);
 
         try {
-            const API_BASE_URL = process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000";
+            const API_BASE_URL = process.env.NEXT_PUBLIC_API_URL ;
             const response = await axios.post(`${API_BASE_URL}/api/auth/register`, {
                 name,
                 email,
