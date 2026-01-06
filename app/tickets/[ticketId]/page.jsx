@@ -78,7 +78,8 @@ export default function TicketDetailPage() {
 
   if (!user) {
     return (
-      <div className="min-h-screen bg-gradient-to-br from-blue-50 via-purple-50 to-pink-50">
+     <div className="min-h-screen bg-gradient-to-br from-teal-50 via-cyan-50 to-sky-100">
+
         <div className="container mx-auto px-4 py-20 text-center">
           <h1 className="text-3xl font-bold text-gray-800 mb-4">
             Please log in to view this ticket
@@ -90,7 +91,8 @@ export default function TicketDetailPage() {
 
   if (loading) {
     return (
-      <div className="min-h-screen bg-gradient-to-br from-blue-50 via-purple-50 to-pink-50">
+     <div className="min-h-screen bg-gradient-to-br from-teal-50 via-cyan-50 to-sky-100">
+
         <Loading />
       </div>
     );
@@ -98,7 +100,8 @@ export default function TicketDetailPage() {
 
   if (error || !ticket) {
     return (
-      <div className="min-h-screen bg-gradient-to-br from-blue-50 via-purple-50 to-pink-50">
+     <div className="min-h-screen bg-gradient-to-br from-teal-50 via-cyan-50 to-sky-100">
+
         <div className="container mx-auto px-4 py-20 text-center">
           <h1 className="text-3xl font-bold text-gray-800 mb-4">
             {error || 'Ticket not found'}
@@ -115,7 +118,7 @@ export default function TicketDetailPage() {
   }
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-blue-50 via-purple-50 to-pink-50">
+    <div className="min-h-screen bg-gradient-to-br from-teal-50 via-cyan-50 to-sky-100">
 
       <div className="container mx-auto px-4 py-12">
         {/* Back Button */}
@@ -142,7 +145,8 @@ export default function TicketDetailPage() {
         <div className="max-w-4xl mx-auto">
           {/* Ticket Header */}
           <div className="bg-white rounded-lg shadow-xl overflow-hidden mb-6">
-            <div className="bg-gradient-to-r from-blue-600 to-purple-600 p-6 text-white">
+           <div className="bg-gradient-to-r from-green-100 to-blue-100 p-6 text-slate-800">
+
               <div className="flex justify-between items-start mb-4">
                 <div>
                   <h1 className="text-3xl font-bold mb-2">

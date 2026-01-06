@@ -83,9 +83,10 @@ export default function AdminPage() {
     }
         
     return (
-        <main className="min-h-screen bg-gradient-to-br from-slate-950 via-slate-900 to-slate-950 py-12">
+       <main className="min-h-screen bg-gradient-to-br from-green-100 via-green-50 to-orange-100 py-12">
+
             <div className="container mx-auto px-6">
-                <h1 className="text-4xl font-bold text-white mb-8">Admin Dashboard</h1>
+                <h1 className="text-4xl font-bold text-slate-800 mb-8">Admin Dashboard</h1>
 
                 {/* Tabs */}
                 <div className="flex gap-4 mb-8 border-b border-slate-700">
@@ -119,7 +120,8 @@ export default function AdminPage() {
                 </div>
 
                 {error && (
-                    <div className="bg-red-500/10 border border-red-500/50 text-red-400 px-6 py-4 rounded-lg mb-6">
+                   <div className="bg-red-100 border border-red-300 text-red-700 px-6 py-4 rounded-lg mb-6">
+
                         {error}
                     </div>
                 )}
@@ -145,7 +147,8 @@ export default function AdminPage() {
                             return (
                                 <div
                                     key={event._id}
-                                    className="bg-gradient-to-br from-slate-900 to-slate-800 p-6 rounded-2xl border border-slate-700/50"
+                                   className="bg-gradient-to-br from-white via-green-50 to-orange-50 p-6 rounded-2xl border border-slate-200 shadow-md"
+
                                 >
                                     <div className="flex justify-between items-start mb-4">
                                         <div className="flex-1">
@@ -201,7 +204,8 @@ export default function AdminPage() {
                             return (
                                 <div
                                     key={booking._id}
-                                    className="bg-gradient-to-br from-slate-900 to-slate-800 p-6 rounded-2xl border border-slate-700/50"
+                                    className="bg-gradient-to-br from-white via-green-50 to-orange-50 p-6 rounded-2xl border border-slate-200 shadow-md"
+
                                 >
                                     <div className="flex justify-between items-start">
                                         <div>
@@ -247,10 +251,11 @@ export default function AdminPage() {
                             return (
                                 <div
                                     key={user._id}
-                                    className="bg-gradient-to-br from-slate-900 to-slate-800 p-6 rounded-2xl border border-slate-700/50"
+                                  className="bg-gradient-to-br from-white via-green-50 to-orange-50 p-6 rounded-2xl border border-slate-200 shadow-md"
+
                                 >
                                     <div className="flex items-center gap-4 mb-4">
-                                        <div className="w-12 h-12 bg-gradient-to-br from-blue-600 to-purple-600 rounded-full flex items-center justify-center text-white font-bold text-xl">
+                                        <div className="w-12 h-12 bg-gradient-to-br from-orange-600 to-green-600 rounded-full flex items-center justify-center text-white font-bold text-xl">
                                             {user.name.charAt(0).toUpperCase()}
                                         </div>
                                         <div className="flex-1">

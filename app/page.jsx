@@ -26,11 +26,13 @@ export default function Home() {
   }, []);
 
   return (
-    <main className="min-h-screen bg-gradient-to-br from-slate-950 via-slate-900 to-slate-950">
+   <main className="min-h-screen bg-gradient-to-br from-blue-50 via-purple-50 to-pink-50">
+
       {/* Hero Section */}
       <section className="relative overflow-hidden">
         {/* Animated background */}
-        <div className="absolute inset-0 bg-gradient-to-r from-blue-600/20 to-purple-600/20 animate-pulse" />
+       <div className="absolute inset-0 bg-gradient-to-r from-blue-100/40 to-purple-100/40 animate-pulse" />
+
         <div className="absolute inset-0 bg-[url('/grid.svg')] opacity-10" />
 
         <div className="relative container mx-auto px-6 py-24 text-center">
@@ -54,8 +56,9 @@ export default function Home() {
       {/* Featured Events */}
       <section className="container mx-auto px-6 py-16">
         <div className="flex justify-between items-center mb-8">
-          <h2 className="text-4xl font-bold text-white">Featured Events</h2>
-          <Link href="/events" className="text-blue-400 hover:text-blue-300 font-semibold flex items-center gap-2 transition-colors">
+          <h2 className="text-4xl font-bold text-black">Featured Events</h2>
+          <Link href="/events" className="text-emerald-600 hover:text-emerald-700 font-semibold flex items-center gap-2 transition-colors">
+
             View All
             <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
@@ -65,7 +68,7 @@ export default function Home() {
 
         {loading ? (
           <div className="text-center py-16">
-            <div className="inline-block animate-spin rounded-full h-12 w-12 border-b-2 border-blue-500"></div>
+            <div className="inline-block animate-spin rounded-full h-12 w-12 border-b-2 border-green-500"></div>
             <p className="text-slate-400 text-lg mt-4">Loading events...</p>
           </div>
         ) : events.length > 0 ? (
@@ -83,36 +86,39 @@ export default function Home() {
 
       {/* Features Section */}
       <section className="container mx-auto px-6 py-16">
-        <h2 className="text-4xl font-bold text-white text-center mb-12">Why Choose EventHub?</h2>
+        <h2 className="text-4xl font-bold text-black text-center mb-12">Why Choose EventHub?</h2>
         <div className="grid gap-8 grid-cols-1 md:grid-cols-3">
-          <div className="bg-gradient-to-br from-slate-900 to-slate-800 p-8 rounded-2xl border border-slate-700/50 hover:border-blue-500/50 transition-all duration-300">
+          <div className="bg-gradient-to-br from-green-50 to-green-100 p-8 rounded-2xl border border-green-200 hover:border-green-400 transition-all duration-300 shadow-md">
+
             <div className="w-16 h-16 bg-blue-600/20 rounded-full flex items-center justify-center mb-4">
               <svg className="w-8 h-8 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
               </svg>
             </div>
-            <h3 className="text-2xl font-bold text-white mb-2">Easy Booking</h3>
-            <p className="text-slate-300">Book your tickets in just a few clicks. Simple, fast, and secure.</p>
+            <h3 className="text-2xl font-bold text-black mb-2">Easy Booking</h3>
+            <p className="text-black">Book your tickets in just a few clicks. Simple, fast, and secure.</p>
           </div>
 
-          <div className="bg-gradient-to-br from-slate-900 to-slate-800 p-8 rounded-2xl border border-slate-700/50 hover:border-purple-500/50 transition-all duration-300">
+         <div className="bg-gradient-to-br from-green-50 to-green-100 p-8 rounded-2xl border border-green-200 hover:border-green-400 transition-all duration-300 shadow-md">
+
             <div className="w-16 h-16 bg-purple-600/20 rounded-full flex items-center justify-center mb-4">
               <svg className="w-8 h-8 text-purple-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
               </svg>
             </div>
-            <h3 className="text-2xl font-bold text-white mb-2">Verified Events</h3>
-            <p className="text-slate-300">All events are verified by our admin team for your safety.</p>
+            <h3 className="text-2xl font-bold text-black mb-2">Verified Events</h3>
+            <p className="text-black">All events are verified by our admin team for your safety.</p>
           </div>
 
-          <div className="bg-gradient-to-br from-slate-900 to-slate-800 p-8 rounded-2xl border border-slate-700/50 hover:border-green-500/50 transition-all duration-300">
+         <div className="bg-gradient-to-br from-green-50 to-green-100 p-8 rounded-2xl border border-green-200 hover:border-green-400 transition-all duration-300 shadow-md">
+
             <div className="w-16 h-16 bg-green-600/20 rounded-full flex items-center justify-center mb-4">
               <svg className="w-8 h-8 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 5v2m0 4v2m0 4v2M5 5a2 2 0 00-2 2v3a2 2 0 110 4v3a2 2 0 002 2h14a2 2 0 002-2v-3a2 2 0 110-4V7a2 2 0 00-2-2H5z" />
               </svg>
             </div>
-            <h3 className="text-2xl font-bold text-white mb-2">Digital Tickets</h3>
-            <p className="text-slate-300">Get your tickets instantly via email. No printing required.</p>
+            <h3 className="text-2xl font-bold text-black mb-2">Digital Tickets</h3>
+            <p className="text-black">Get your tickets instantly via email. No printing required.</p>
           </div>
         </div>
       </section>

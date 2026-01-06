@@ -17,7 +17,10 @@ export default async function EventsPage() {
     }
 
     return (
-        <main className="min-h-screen bg-gradient-to-br from-slate-950 via-slate-900 to-slate-950 py-12">
+     <main className="min-h-screen bg-gradient-to-br from-green-300 via-green-50 to-emerald-200 py-12">
+
+
+
             <div className="container mx-auto px-6">
                 <div className="mb-12 text-center">
                     <h1 className="text-5xl font-bold text-white mb-4">All Events</h1>
@@ -25,9 +28,11 @@ export default async function EventsPage() {
                 </div>
 
                 {error ? (
-                    <div className="bg-red-500/10 border border-red-500/50 text-red-400 px-6 py-4 rounded-lg max-w-2xl mx-auto">
+                 <div className="min-h-screen bg-gradient-to-br from-green-300 via-green-50 to-emerald-200 py-12 flex items-center justify-center">
+
+
                         Failed to load events: {error}
-                    </div>
+                       </div>
                 ) : events.length > 0 ? (
                     <div className="grid gap-6 grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
                         {events.map((event) => (
@@ -36,7 +41,8 @@ export default async function EventsPage() {
                     </div>
                 ) : (
                     <div className="text-center py-16">
-                        <div className="w-24 h-24 bg-slate-800 rounded-full flex items-center justify-center mx-auto mb-6">
+                     <div className="w-24 h-24 bg-green-300 rounded-full flex items-center justify-center mx-auto mb-6">
+
                             <svg className="w-12 h-12 text-slate-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
                             </svg>

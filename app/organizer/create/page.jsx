@@ -58,13 +58,16 @@ export default function CreateEventPage() {
     };
 
     return (
-        <main className="min-h-screen bg-gradient-to-br from-slate-950 via-slate-900 to-slate-950 py-12">
+       <main className="min-h-screen bg-gradient-to-br from-green-100 via-green-50 to-green-200 py-12">
+
             <div className="container mx-auto px-6 max-w-2xl">
                 <h1 className="text-4xl font-bold text-white mb-8">Create New Event</h1>
 
-                <div className="bg-gradient-to-br from-slate-900 to-slate-800 p-8 rounded-2xl shadow-2xl border border-slate-700/50">
+                <div className="bg-gradient-to-br from-green-50 to-green-100 p-8 rounded-2xl shadow-lg border border-green-200">
+
                     {error && (
-                        <div className="bg-red-500/10 border border-red-500/50 text-red-400 px-4 py-3 rounded-lg mb-6">
+                       <div className="bg-sky-100 border border-sky-300 text-sky-700 px-4 py-3 rounded-lg mb-6">
+
                             {error}
                         </div>
                     )}
@@ -113,7 +116,8 @@ export default function CreateEventPage() {
                                 required
                                 value={formData.eventDate}
                                 onChange={handleChange}
-                                className="w-full px-4 py-3 bg-slate-800 border border-slate-700 rounded-lg text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-purple-500 focus:border-transparent transition-all"
+                               className="w-full px-4 py-3 bg-white border border-slate-300 rounded-lg text-slate-800 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-green-400 focus:border-transparent transition-all"
+
                             />
                         </div>
 
@@ -128,7 +132,8 @@ export default function CreateEventPage() {
                                 required
                                 value={formData.location}
                                 onChange={handleChange}
-                                className="w-full px-4 py-3 bg-slate-800 border border-slate-700 rounded-lg text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-purple-500 focus:border-transparent transition-all"
+                               className="w-full px-4 py-3 bg-white border border-slate-300 rounded-lg text-slate-800 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-green-400 focus:border-transparent transition-all"
+
                                 placeholder="Event location"
                             />
                         </div>
@@ -145,7 +150,8 @@ export default function CreateEventPage() {
                                 min="1"
                                 value={formData.totalSeats}
                                 onChange={handleChange}
-                                className="w-full px-4 py-3 bg-slate-800 border border-slate-700 rounded-lg text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-purple-500 focus:border-transparent transition-all"
+                               className="w-full px-4 py-3 bg-white border border-slate-300 rounded-lg text-slate-800 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-sky-400 focus:border-transparent transition-all"
+
                                 placeholder="Number of available seats"
                             />
                         </div>

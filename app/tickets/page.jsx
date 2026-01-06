@@ -45,7 +45,8 @@ export default function TicketsPage() {
 
   if (!user) {
     return (
-      <div className="min-h-screen bg-gradient-to-br from-blue-50 via-purple-50 to-pink-50">
+      <div className="min-h-screen bg-gradient-to-br from-teal-50 via-cyan-50 to-sky-100">
+
         <Header />
         <div className="container mx-auto px-4 py-20 text-center">
           <h1 className="text-3xl font-bold text-gray-800 mb-4">
@@ -58,15 +59,16 @@ export default function TicketsPage() {
 
   if (loading) {
     return (
-      <div className="min-h-screen bg-gradient-to-br from-blue-50 via-purple-50 to-pink-50">
+     <div className="min-h-screen bg-gradient-to-br from-teal-50 via-cyan-50 to-sky-100">
+
         <Loading />
       </div>
     );
   }
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-blue-50 via-purple-50 to-pink-50">
-      
+   <div className="min-h-screen bg-gradient-to-br from-teal-50 via-cyan-50 to-sky-100">
+
 
       <div className="container mx-auto px-4 py-12">
         {/* Page Header */}

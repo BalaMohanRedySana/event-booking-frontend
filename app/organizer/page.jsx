@@ -47,7 +47,8 @@ export default function OrganizerPage() {
     }
 
     return (
-        <main className="min-h-screen bg-gradient-to-br from-slate-950 via-slate-900 to-slate-950 py-12">
+        <main className="min-h-screen bg-gradient-to-br from-green-100 via-green-50 to-orange-100 py-12">
+
             <div className="container mx-auto px-6">
                 <div className="flex justify-between items-center mb-8">
                     <h1 className="text-4xl font-bold text-white">My Events</h1>
@@ -72,7 +73,8 @@ export default function OrganizerPage() {
                 </div>
 
                 {error && (
-                    <div className="bg-red-500/10 border border-red-500/50 text-red-400 px-6 py-4 rounded-lg mb-6">
+                   <div className="bg-sky-100 border border-sky-300 text-sky-700 px-6 py-4 rounded-lg mb-6">
+
                         {error}
                     </div>
                 )}
@@ -101,7 +103,8 @@ export default function OrganizerPage() {
                             return (
                                 <div
                                     key={event._id}
-                                    className="bg-gradient-to-br from-slate-900 to-slate-800 p-6 rounded-2xl border border-slate-700/50 hover:border-purple-500/50 transition-all duration-300"
+                                    className="bg-white p-6 rounded-2xl border border-slate-200 hover:border-green-400 transition-all duration-300 shadow-md"
+
                                 >
                                     <div className="flex justify-between items-start mb-4">
                                         <div>
