@@ -126,7 +126,7 @@ export default function RegisterPage() {
                                         className="w-4 h-4 text-blue-600 focus:ring-blue-500"
                                     />
                                     <div className="ml-3">
-                                        <p className="text-white font-semibold">Event Attendee</p>
+                                        <p className="text-black font-semibold">Event Attendee</p>
                                         <p className="text-slate-400 text-sm">Browse and book events</p>
                                     </div>
                                 </label>
@@ -142,7 +142,7 @@ export default function RegisterPage() {
                                         className="w-4 h-4 text-purple-600 focus:ring-purple-500"
                                     />
                                     <div className="ml-3">
-                                        <p className="text-white font-semibold">Event Organizer</p>
+                                        <p className="text-black font-semibold">Event Organizer</p>
                                         <p className="text-slate-400 text-sm">Create and manage events</p>
                                     </div>
                                 </label>
